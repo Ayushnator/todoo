@@ -1,0 +1,42 @@
+.block {
+  border: 3px solid #333;
+  border-radius: 10px;
+  width: 100px;
+  height: 100px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  background-color: white;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.block:hover:not(.filled) {
+  background-color: #f0f0f0;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.block:active {
+  transform: scale(0.98);
+}
+
+.block.filled {
+  cursor: not-allowed;
+}
+
+.block.x-player {
+  color: #667eea;
+}
+
+.block.o-player {
+  color: #ff6b6b;
+}
+
+.block:focus {
+  outline: 2px solid #667eea;
+  outline-offset: 2px;
+}
